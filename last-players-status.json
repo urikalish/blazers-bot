@@ -13,7 +13,7 @@
     "fullName": "Damian Lillard",
     "position": "G",
     "shirt": "0",
-    "status": "GTD"
+    "status": "OUT"
   },
   {
     "id": 4279888,
@@ -21,7 +21,7 @@
     "fullName": "Ja Morant",
     "position": "G",
     "shirt": "1",
-    "status": "OUT"
+    "status": "GTD"
   },
   {
     "id": 4593043,
@@ -85,7 +85,7 @@
     "fullName": "Yang Hansen",
     "position": "C",
     "shirt": "16",
-    "status": "ACT"
+    "status": "OUT"
   },
   {
     "id": 4914336,
