@@ -13,7 +13,7 @@
     "fullName": "Damian Lillard",
     "position": "G",
     "shirt": "0",
-    "status": "GTD"
+    "status": "OUT"
   },
   {
     "id": 4279888,
@@ -45,7 +45,7 @@
     "fullName": "Jrue Holiday",
     "position": "G",
     "shirt": "5",
-    "status": "ACT"
+    "status": "GTD"
   },
   {
     "id": 4683021,
@@ -85,7 +85,7 @@
     "fullName": "Yang Hansen",
     "position": "C",
     "shirt": "16",
-    "status": "GTD"
+    "status": "OUT"
   },
   {
     "id": 4914336,
